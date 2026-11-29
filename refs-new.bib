@@ -16,14 +16,14 @@
   author = {Barrett, Jonathan and Lorenz, Robin and Oreshkov, Ognyan},
   title = {Cyclic quantum causal models},
   journal = {Nature Communications},
-  volume = {12}, number = {885}, year = {2021},
+  volume = {12}, pages = {885}, year = {2021},
   doi = {10.1038/s41467-020-20456-x},
 }
 @article{oreshkov2012noncausal,  % VERIFIED
   author = {Oreshkov, Ognyan and Costa, Fabio and Brukner, {\v{C}}aslav},
   title = {Quantum correlations with no causal order},
   journal = {Nature Communications},
-  volume = {3}, number = {1092}, year = {2012},
+  volume = {3}, pages = {1092}, year = {2012},
   doi = {10.1038/ncomms2076},
 }
 @article{chiribella2013switch,  % VERIFIED
@@ -85,7 +85,7 @@
 }
 @article{kammar2026threads,  % VERIFIED
   author = {Kammar, Ohad and Liell-Cock, Jack and Lindley, Sam and Matache, Cristina and Staton, Sam},
-  title = {An equational axiomatization of dynamic threads via algebraic effects},
+  title = {An equational axiomatization of dynamic threads via algebraic effects: presheaves on finite relations, labelled posets, and parameterized algebraic theories},
   journal = {Proceedings of the ACM on Programming Languages},
   volume = {10}, number = {POPL}, pages = {1847--1875}, year = {2026},
   note = {arXiv:2602.05850},
@@ -269,7 +269,7 @@
 @article{wechs2023timedelocalised,
   author = {Wechs, Julian and Branciard, Cyril and Oreshkov, Ognyan},
   title = {Existence of processes violating causal inequalities on time-delocalised subsystems},
-  journal = {Nature Communications}, volume = {14}, number = {1471}, year = {2023},
+  journal = {Nature Communications}, volume = {14}, pages = {1471}, year = {2023},
   doi = {10.1038/s41467-023-36893-3},
 }
 @inproceedings{gutoski2007games,
@@ -305,12 +305,13 @@
   year = {2024},
   doi = {10.5287/ora-qr9z52v97},
 }
-@article{simmons2024completelogic,  % from memory: verify
+@misc{simmons2024completelogic,  % checked against arxiv.org/abs/2403.09297, 29 Nov 2026
   author = {Simmons, Will and Kissinger, Aleks},
   title = {A complete logic for causal consistency},
-  journal = {arXiv preprint arXiv:2403.09297},
   year = {2024},
-  doi = {10.48550/arXiv.2403.09297},
+  eprint = {2403.09297},
+  eprinttype = {arXiv},
+  eprintclass = {cs.LO},
 }
 
 % ---------------------------------------------------------------------
@@ -318,7 +319,7 @@
 % Written from memory: VERIFY before submission.
 % ---------------------------------------------------------------------
 
-@article{pearl1995docalculus,  % from memory: verify
+@article{pearl1995docalculus,  % checked against doi.org metadata, 29 Nov 2026
   author  = {Pearl, Judea},
   title   = {Causal diagrams for empirical research},
   journal = {Biometrika},
@@ -329,7 +330,7 @@
   doi     = {10.1093/biomet/82.4.669}
 }
 
-@inproceedings{huang2006complete,  % from memory: verify
+@inproceedings{huang2006complete,  % checked against doi.org metadata, 29 Nov 2026
   author    = {Huang, Yimin and Valtorta, Marco},
   title     = {Pearl's calculus of intervention is complete},
   booktitle = {Proceedings of the 22nd Conference on Uncertainty in Artificial Intelligence (UAI)},
@@ -337,11 +338,12 @@
   doi       = {10.48550/arXiv.1206.6831}  % arXiv DOI: UAI 2006 issues none
 }
 
-@inproceedings{shpitser2006identification,  % from memory: verify; no DOI exists (AAAI 2006)
+@inproceedings{shpitser2006identification,  % title/authors/pages checked (OpenAlex), 29 Nov 2026; no DOI exists (AAAI 2006)
   author    = {Shpitser, Ilya and Pearl, Judea},
   title     = {Identification of joint interventional distributions in recursive semi-{M}arkovian causal models},
   booktitle = {Proceedings of the 21st National Conference on Artificial Intelligence (AAAI)},
-  year      = {2006}
+  year      = {2006},
+  pages = {1219--1226},
 }
 
 @misc{forre2017markov,  % from memory: verify
@@ -352,15 +354,16 @@
   doi    = {10.48550/arXiv.1710.08775}
 }
 
-@inproceedings{mooij2013ode,  % from memory: verify
+@inproceedings{mooij2013ode,  % title/authors/pages checked (arXiv DOI metadata, OpenAlex), 29 Nov 2026
   author    = {Mooij, Joris M. and Janzing, Dominik and Sch{\"o}lkopf, Bernhard},
   title     = {From ordinary differential equations to structural causal models: the deterministic case},
   booktitle = {Proceedings of the 29th Conference on Uncertainty in Artificial Intelligence (UAI)},
   year      = {2013},
+  pages     = {440--448},
   doi       = {10.48550/arXiv.1304.7920}  % arXiv DOI: UAI 2013 issues none
 }
 
-@article{vakar2019domain,  % from memory: verify
+@article{vakar2019domain,  % checked against doi.org metadata, 29 Nov 2026
   author  = {V{\'a}k{\'a}r, Matthijs and Kammar, Ohad and Staton, Sam},
   title   = {A domain theory for statistical probabilistic programming},
   journal = {Proceedings of the ACM on Programming Languages},
@@ -379,21 +382,23 @@
   doi       = {10.1109/LICS52264.2021.9470552}
 }
 
-@inproceedings{pirog2018scoped,  % from memory: verify
+@inproceedings{pirog2018scoped,  % checked against doi.org metadata, 29 Nov 2026
   author    = {Pir{\'o}g, Maciej and Schrijvers, Tom and Wu, Nicolas and Jaskelioff, Mauro},
   title     = {Syntax and semantics for operations with scopes},
   booktitle = {33rd Annual ACM/IEEE Symposium on Logic in Computer Science (LICS)},
   year      = {2018},
-  doi       = {10.1145/3209108.3209166}
+  doi       = {10.1145/3209108.3209166},
+  pages = {809--818},
 }
 
-@article{fritz2023representable,  % from memory: verify
+@article{fritz2023representable,  % checked against doi.org metadata, 29 Nov 2026
   author  = {Fritz, Tobias and Gonda, Tom{\'a}{\v s} and Perrone, Paolo and Rischel, Eigil Fjeldgren},
   title   = {Representable {M}arkov categories and comparison of statistical experiments in categorical probability},
   journal = {Theoretical Computer Science},
   volume  = {961},
   year    = {2023},
-  doi     = {10.1016/j.tcs.2023.113896}
+  doi     = {10.1016/j.tcs.2023.113896},
+  pages = {113896},
 }
 
 @inproceedings{abadi1999dcc,  % from memory: verify
