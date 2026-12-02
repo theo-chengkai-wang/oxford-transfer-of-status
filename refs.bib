@@ -1023,13 +1023,13 @@ series = {UAI '90}
 }
 
 
-@book{koller2009pgm,
+@book{koller2009pgm,  % tidied by Claude 2 Dec 2026: series moved out of title, abstract dropped
 author = {Koller, Daphne and Friedman, Nir},
-title = {Probabilistic Graphical Models: Principles and Techniques - Adaptive Computation and Machine Learning},
+title = {Probabilistic Graphical Models: Principles and Techniques},
+series = {Adaptive Computation and Machine Learning},
 year = {2009},
 isbn = {0262013193},
-publisher = {The MIT Press},
-abstract = {Most tasks require a person or an automated system to reasonto reach conclusions based on available information. The framework of probabilistic graphical models, presented in this book, provides a general approach for this task. The approach is model-based, allowing interpretable models to be constructed and then manipulated by reasoning algorithms. These models can also be learned automatically from data, allowing the approach to be used in cases where manually constructing a model is difficult or even impossible. Because uncertainty is an inescapable aspect of most real-world applications, the book focuses on probabilistic models, which make the uncertainty explicit and provide models that are more faithful to reality. Probabilistic Graphical Models discusses a variety of models, spanning Bayesian networks, undirected Markov networks, discrete and continuous models, and extensions to deal with dynamical systems and relational data. For each class of models, the text describes the three fundamental cornerstones: representation, inference, and learning, presenting both basic concepts and advanced techniques. Finally, the book considers the use of the proposed framework for causal reasoning and decision making under uncertainty. The main text in each chapter provides the detailed technical development of the key ideas. Most chapters also include boxes with additional material: skill boxes, which describe techniques; case study boxes, which discuss empirical cases related to the approach described in the text, including applications in computer vision, robotics, natural language understanding, and computational biology; and concept boxes, which present significant concepts drawn from the material in the chapter. Instructors (and readers) can group chapters in various combinations, from core topics to more technically advanced material, to suit their particular needs. Adaptive Computation and Machine Learning series}
+publisher = {The MIT Press}
 }
 
 @inproceedings{staton2017commutative,  % checked against doi.org metadata, 29 Nov 2026
@@ -1227,20 +1227,16 @@ numpages = {42}
                   co-located with POPL 2025, Denver, CO, USA},
 }
 
-@article{geiger1990,
+@article{geiger1990,  % tidied by Claude 2 Dec 2026: {Bayesian}, bare doi, url/eprint/abstract dropped
 author = {Geiger, Dan and Verma, Thomas and Pearl, Judea},
-title = {Identifying independence in bayesian networks},
+title = {Identifying independence in {Bayesian} networks},
 journal = {Networks},
 volume = {20},
 number = {5},
-pages = {507-534},
-doi = {https://doi.org/10.1002/net.3230200504},
-url = {https://onlinelibrary.wiley.com/doi/abs/10.1002/net.3230200504},
-eprint = {https://onlinelibrary.wiley.com/doi/pdf/10.1002/net.3230200504},
-abstract = {Abstract An important feature of Bayesian networks is that they facilitate explicit encoding of information about independencies in the domain, information that is indispensable for efficient inferencing. This article characterizes all independence assertions that logically follow from the topology of a network and develops a linear time algorithm that identifies these assertions. The algorithm's correctness is based on the soundness of a graphical criterion, called d-separation, and its optimality stems from the completeness of d-separation. An enhanced version of d-separation, called D-separation, is defined, extending the algorithm to networks that encode functional dependencies. Finally, the algorithm is shown to work for a broad class of nonprobabilistic independencies.},
+pages = {507--534},
+doi = {10.1002/net.3230200504},
 year = {1990}
 }
-
 
 @article{lamport1978,
 author = {Lamport, Leslie},
@@ -1263,21 +1259,13 @@ keywords = {clock synchronization, computer networks, distributed systems, multi
 }
 
 
-@article{procopio2015quantumswitch,
-	abstract = {Quantum computers achieve a speed-up by placing quantum bits (qubits) in superpositions of different states. However, it has recently been appreciated that quantum mechanics also allows one to `superimpose different operations'. Furthermore, it has been shown that using a qubit to coherently control the gate order allows one to accomplish a task---determining if two gates commute or anti-commute---with fewer gate uses than any known quantum algorithm. Here we experimentally demonstrate this advantage, in a photonic context, using a second qubit to control the order in which two gates are applied to a first qubit. We create the required superposition of gate orders by using additional degrees of freedom of the photons encoding our qubits. The new resource we exploit can be interpreted as a superposition of causal orders, and could allow quantum algorithms to be implemented with an efficiency unlikely to be achieved on a fixed-gate-order quantum computer.},
+@article{procopio2015quantumswitch,  % tidied by Claude 2 Dec 2026: invalid date/isbn, duplicate url, abstract dropped
 	author = {Procopio, Lorenzo M. and Moqanaki, Amir and Ara{\'u}jo, Mateus and Costa, Fabio and Alonso Calafell, Irati and Dowd, Emma G. and Hamel, Deny R. and Rozema, Lee A. and Brukner, {\v C}aslav and Walther, Philip},
-	date = {2015/08/07},
-	date-added = {2026-12-02 14:56:53 +0000},
-	date-modified = {2026-12-02 14:56:53 +0000},
-	doi = {10.1038/ncomms8913},
-	id = {Procopio2015},
-	isbn = {2041-1723},
+	title = {Experimental superposition of orders of quantum gates},
 	journal = {Nature Communications},
+	volume = {6},
 	number = {1},
 	pages = {7913},
-	title = {Experimental superposition of orders of quantum gates},
-	url = {https://doi.org/10.1038/ncomms8913},
-	volume = {6},
 	year = {2015},
-	bdsk-url-1 = {https://doi.org/10.1038/ncomms8913}}
-
+	doi = {10.1038/ncomms8913}
+}
