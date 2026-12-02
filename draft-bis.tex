@@ -630,7 +630,7 @@ We derive $\LHO$ by denotational and functional programming techniques. We first
 
 \section{Project Proposal}\label{sec:proposal}
 
-For the rest of my DPhil, I plan to work on developing better categorical and programming language theoretic foundations for causality, extending my work during first year \cite{wang2026causalppl}. To be more precise, I can broadly divide my research goals into three categories\footnote{Not in the sense of category theory.}:
+The first step of my DPhil is the POPL paper \cite{wang2026causalppl}. For the rest of my DPhil, I plan to work on developing better categorical and programming language theoretic foundations for causality, extending my work during first year \cite{wang2026causalppl}. To be more precise, I can broadly divide my research goals into three categories\footnote{Not in the sense of category theory.}:
 \begin{itemize}
     \item Developing the field of causal probabilistic programming languages;
     \item Developing alternative programming language tools for graph-oriented causal modelling;
@@ -690,7 +690,9 @@ The goal of this line of research would be to consider the causal graph, instead
 
 This direction is the least thought out and bears the highest risk. The motivation is simple: many fields in computer science talk about causality. As detailed in \cref{sec:otherfields}, causality in other fields refers to the order in which observable events occur: in concurrency these are observable events from different threads, and in quantum computing these are the order in which the input quantum operations are applied in a higher-order quantum process. How are these notions of causality related, and can we give a unifying presentation of those fields? 
 
-As mentioned before, my understanding of these fields are currently relatively limited, and a serious research programme in this direction would require a comprehensive literature review in these fields to see whether there are interesting connections. In the following, I briefly expand on two directions below that might be interesting to explore.
+As mentioned before, my understanding of these fields are currently relatively limited, and a serious research programme in this direction would require a comprehensive literature review in these fields to see whether there are interesting connections. That said, I am confident that I will be able to do so, leveraging my expertise in quantum computing and quantum programming languages, in particular my LICS 2025 paper on quantum verification \cite{barthe2025qOTL}, and my master's thesis and PLanQC abstract on semantics for quantum communication \cite{wang2024algebraic,wang2025planqc}. Recently, I've been working on proving a universality and completeness result of my algebraic theory for quantum communication with respect to a class of higher order quantum processes. 
+
+In the following, I briefly expand on two directions below that might be interesting to explore.
 
 \paragraph{Intensional and extensional notions of causality} The different notions of causality that we have mentioned in the literature review can be divided into two kinds: causality where we have access to an explicit graph (causal identifiability, pomsets, quantum combs), and causality that is extensionally inferred from a particular computation (interventional/twinning equivalences in our work, signalling constraints for higher order quantum processes). 
 
