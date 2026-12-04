@@ -5,8 +5,8 @@
 \usepackage{biblatex}
 \input{pkgs.tex}
 \title{Qualifying Dissertation for the Transfer of Status}
-\author{Theo Wang}
-\date{\today}
+\author{Theo Wang\\[0.4em]\normalsize Supervisor: Sam Staton}
+\date{Michaelmas 2026}
 
 \addbibresource{refs.bib}
 \addbibresource{refs-quantum.bib} % added by Claude 26 Nov 2026 (quantum / concurrency entries)
@@ -557,9 +557,9 @@ Using these signalling constraints one can gather together \emph{causal relation
 It is also interesting to note that higher order quantum processes have been used to define \emph{quantum causal models} \cite{barrett2020quantumcausalmodels}, with the holes acting as intervention points. Cyclic such models have been used to study indefinite causal orders \cite{barrett2021cyclic}. It would be interesting to explore this space further.
 
 \section{Progress during my first year}\label{sec:firstyear}
-I spent the majority of my first year concentrated on developing semantics for causal probabilistic programming, in collaboration with Dario Stein, Michael Lee, Ohad Kammar, Jeremy Yallop, my supervisor Sam Staton, and industry collaborators Eli Bingham and John Feser from Basis who are behind Omega \cite{tavares2021language} and ChiRho \cite{chirho}. I joined the collaboration 9 months before the start of the DPhil, during which time I developed a semantics for ChiRho, which we presented in the form of a Haskell embedding at LAFI 2026 \cite{lafi-wang}. Our insights are summarised in \cref{sec:existing}. However, ChiRho is not without its flaws: its programming model relies on subtle interactions between effect handlers and tensor broadcasting and doesn't have a clear correspondence with traditional causal inference literature \cite{lafi-wang,wang2026causalppl}. 
+I spent the majority of my first year concentrated on developing semantics for causal probabilistic programming, in collaboration with Dario Stein, Michael Lee, Ohad Kammar, Jeremy Yallop, my supervisor Sam Staton, and industry collaborators Eli Bingham and John Feser from Basis, the research organisation behind Omega \cite{tavares2021language} and ChiRho \cite{chirho}. This year's work led to a POPL paper \cite{wang2026causalppl}. This section, adapted from the submission, summarises our contributions. 
 
-This year, I continued working on causal probabilistic programming by gathering the insights from ChiRho (reader monads for interventions, vectorisation for twinning) and starting from first principles. This led to our submission (which I used as term paper), now accepted to POPL 2027. This section, adapted from the submission, summarises our contributions. I intend to continue working on this line of research; my main ideas are summarised in \cref{sec:proposal}. 
+I started taking part in the collaboration 9 months before the start of the DPhil, during which time I developed a semantics for ChiRho, which we presented in the form of a Haskell embedding at LAFI 2026 \cite{lafi-wang}. Our insights are summarised in \cref{sec:existing}. However, ChiRho is not without its flaws: its programming model relies on subtle interactions between effect handlers and tensor broadcasting and doesn't have a clear correspondence with traditional causal inference literature \cite{lafi-wang,wang2026causalppl}. This year, I continued working on causal probabilistic programming by gathering the insights from \cite{lafi-wang} and starting over from first principles. This led to our POPL 2027 paper \cite{wang2026causalppl}. All of the technical content of the POPL paper was developed during the first year of the DPhil. I intend to continue working on this line of research; my main ideas are summarised in \cref{sec:proposal}.
 
 \paragraph{Contribution 1: semantic foundations of causal programming}\label{par:contrib1}
 Our first contribution is developing a semantic foundation of causal models by taking the analogy with probabilistic programs seriously. Firstly, we reconstruct Pearl's rungs of causality as a hierarchy of simple first order probabilistic programming languages $\Lone, \Ltwo, \Lthree$.  Each language exposes more intension than the previous one using syntactic annotations, and causal inference is performed using program transformations that consume these syntactic annotations: $\Lone$ is a standard first order PPL; $\Ltwo$ exposes typed holes named \emph{intervention labels}, canonically of type $\Maybe{A}$, allowing substituting to optionally perform an intervention; $\Lthree$ annotates each let binding with $\mathbf{exo}$ or $\mathbf{endo}$, so that twinning can be formulated as a vectorisation transform. The same idea underlies the intervention-as-program-transformation view of Witty~\cite{witty2021sbi,witty2023bayesian}, the logical account by Ibeling and Icard~\cite{ibeling2020hierarchy}, and the string-diagrammatic accounts of Jacobs et al.~\cite{jacobs2019causal} and Lorenz and Tull~\cite{lorenz2023causalmodelsstringdiagrams}. 
@@ -635,7 +635,12 @@ The first step of my DPhil is the POPL paper \cite{wang2026causalppl}. For the r
     \item Developing alternative programming language tools for graph-oriented causal modelling;
     \item Relating Pearl's causality to other notions in higher order quantum computing and concurrency.
 \end{itemize}
-The three categories are in increasing order of risk, and it is in this same order that I plan to pursue them. I outline the motivation and initial ideas of all three categories below. 
+The three categories are in increasing order of risk, and it is in this same order that I plan to pursue them during the remaining years of the DPhil. I outline the motivation and initial ideas of all three categories below. 
+
+A possible timeline would be to first complete the camera-ready version of the POPL paper, and then in my second year move on to doing a more thorough exploration of the different ideas in the first category, evaluate their feasibility with the help of my supervisor Sam Staton, and pick the most promising directions to pursue further. Then, in my third year I can do the same for the second and the third categories. 
+
+The main risk is that several of the proposed lines of research do not work out, but this is mitigated by two factors. Firstly, I plan to start to work in the first category, which is relatively low risk as it directly extends the work I did in my first year. Secondly,  different lines of research have a lot of synergy between them. To name a few examples, learning about cyclic models will help me understand more about indefinite causal orders in the quantum setting; implementing a causal PPL library will allow me to explore more complex examples that involve needing more expressiveness in the language.
+
 
 \subsection{Developing the field of Causal PPLs}\label{sec:cpplproposal}
 This line will mainly be extending my work during the first year \cite{wang2026causalppl}. The main goal is to develop the ideas that we have about the right abstractions for causal probabilistic programming into expressive practical programming languages. By doing so, we will further develop our abstractions, which have the potential of shedding light on the fundamental structures behind causal modelling. 
